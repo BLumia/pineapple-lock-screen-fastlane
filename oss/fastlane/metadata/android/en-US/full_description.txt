@@ -1,6 +1,6 @@
 Pineapple Lock Screen (OSS version) is a small, simple, clean, and fast application that helps you turn your phone screen off (lock screen) without using the physical power button. This could help you increase the life of your physical power button, just in case your power physical button is near broken.
 
-This application makes use of the Android accessibility feature so it doesn't require root privilege to work.
+This application makes use of the Android accessibility feature so it doesn't require root privilege to work. Alternatively, A Shizuku-based mode is also available for those who cannot use the accessibility feature.
 
 Pineapple Lock Screen (OSS version) is the Open Source Software version of the Pineapple Lock Screen app. It has the identical functionality as the paid version (Plus version) on the store. If you do think this app is helpful, you can buy the plus version to show your support at: https://link.blumia.net/lockscreenplus-playstore
 
