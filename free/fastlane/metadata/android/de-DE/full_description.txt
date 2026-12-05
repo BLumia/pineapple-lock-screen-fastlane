@@ -1,0 +1,24 @@
+Pineapple Lock Screen ist eine kleine, schlichte, aufgeräumte und schnelle App, mit der Sie den Bildschirm Ihres Smartphones (Sperrbildschirm) ohne die physische Power-Taste ausschalten können. So verlängern Sie die Lebensdauer Ihrer physischen Power-Taste und beugen einem vorzeitigen Defekt vor.
+
+Diese App nutzt die Bedienungshilfen von Android, daher ist zum Sperren des Bildschirms keine Root-Berechtigung erforderlich.
+
+Funktionen
+
+✓ Bildschirm mit nur einem Fingertipp sperren
+✓ Verknüpfung zum direkten Sperren des Bildschirms erstellen, ohne die App öffnen zu müssen
+✓ Verknüpfung ohne App-Icon-Badge in der Ecke erstellen*
+✓ Folgt dem System-Farbschema (hell/dunkel)
+✓ Keine Root-Berechtigung erforderlich
+✓ Keine Werbung
+
+Verwendung
+
+Nach der Installation müssen Sie den zugehörigen Bedienungshilfen-Dienst aktivieren, damit die Sperrfunktion funktioniert. Folgen Sie einfach der Beschreibung in der App – mehr ist nicht nötig.
+
+Bitte beachten Sie: Nach jedem Neustart oder wenn die App aus anderen Gründen erzwungen beendet wird, müssen Sie den Bedienungshilfen-Dienst erneut aktivieren.
+
+Optional können Sie auch eine Verknüpfung in Ihrem Launcher erstellen, um den Bildschirm ohne Öffnen der App auszuschalten. Dies ist nicht erforderlich, und die Verknüpfung kann entfernt werden, sobald Sie sie nicht mehr benötigen.
+
+Wenn Ihnen diese App weiterhilft, holen Sie sich gerne die Plus-Version, um die Entwicklung zu unterstützen und zusätzliche experimentelle Funktionen zu erhalten: https://link.blumia.net/lockscreenplus-playstore
+
+* Diese Funktion erfordert Unterstützung durch den Launcher; getestet mit Pixel Launcher und Microsoft Launcher. Das Verhalten lässt sich auch in den Einstellungen der App umschalten.

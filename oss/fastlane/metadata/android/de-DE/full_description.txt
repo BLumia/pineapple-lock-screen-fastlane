@@ -1,0 +1,26 @@
+Pineapple Lock Screen (OSS-Version) ist eine kleine, schlichte, aufgeräumte und schnelle App, mit der Sie den Bildschirm Ihres Smartphones (Sperrbildschirm) ohne die physische Power-Taste ausschalten können. So verlängern Sie die Lebensdauer Ihrer physischen Power-Taste und beugen einem vorzeitigen Defekt vor.
+
+Diese App nutzt die Bedienungshilfen von Android, daher ist keine Root-Berechtigung erforderlich. Alternativ steht auch ein Shizuku-basierter Modus für alle bereit, die die Bedienungshilfen-Funktion nicht nutzen können.
+
+Pineapple Lock Screen (OSS-Version) ist die Open-Source-Version der App Pineapple Lock Screen. Sie bietet denselben Funktionsumfang wie die kostenpflichtige Plus-Version im Store. Wenn Ihnen diese App weiterhilft, können Sie die Plus-Version kaufen, um die Entwicklung zu unterstützen: https://link.blumia.net/lockscreenplus-playstore
+
+Funktionen
+
+✓ Bildschirm mit nur einem Fingertipp sperren
+✓ Verknüpfung zum direkten Sperren des Bildschirms erstellen, ohne die App öffnen zu müssen
+✓ Verknüpfung ohne App-Icon-Badge in der Ecke erstellen*
+✓ Schnelleinstellungen-Kachel zum Ausschalten des Bildschirms hinzufügen
+✓ Folgt dem System-Farbschema (hell/dunkel)
+✓ Keine Root-Berechtigung erforderlich
+✓ Keine Werbung
+
+Verwendung
+
+Nach der Installation müssen Sie den zugehörigen Bedienungshilfen-Dienst aktivieren, damit die Sperrfunktion funktioniert. Folgen Sie einfach der Beschreibung in der App – mehr ist nicht nötig**.
+
+Bitte beachten Sie: Nach jedem Neustart oder wenn die App aus anderen Gründen erzwungen beendet wird, müssen Sie den Bedienungshilfen-Dienst erneut aktivieren.
+
+Optional können Sie auch eine Verknüpfung in Ihrem Launcher erstellen und/oder eine Kachel zu den Schnelleinstellungen hinzufügen, um den Bildschirm ohne Öffnen der App auszuschalten. Dies ist nicht erforderlich, und die Verknüpfung kann entfernt werden, sobald Sie sie nicht mehr benötigen.
+
+* Diese Funktion erfordert Unterstützung durch den Launcher; getestet mit Pixel Launcher und Microsoft Launcher. Das Verhalten lässt sich auch in den Einstellungen der App umschalten.
+** Seit Android 13 müssen bei sideloaded Apps die eingeschränkten Einstellungen vom Nutzer manuell freigegeben werden, bevor die Bedienungshilfen-Funktion genutzt werden kann. Weitere Informationen dazu finden Sie unter https://support.google.com/android/answer/12623953.
