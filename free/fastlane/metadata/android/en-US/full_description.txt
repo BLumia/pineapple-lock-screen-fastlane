@@ -1,6 +1,8 @@
 Pineapple Lock Screen is a small, simple, clean, and fast application that helps you turn your phone screen off (lock screen) without using the physical power button. This could help you increase the life of your physical power button, just in case your power physical button is near broken.
 
-This application makes use of the Android accessibility feature so it doesn't require root privilege to work.
+This application can also serve as an accessibility tool: if you have difficulty pressing the physical power button due to muscle weakness or conditions such as ALS (amyotrophic lateral sclerosis), if pressing the button causes pain due to arthritis, or if hand tremors make it hard to accurately press the small side button, you can simply tap the screen to lock your phone. It also makes locking easier when your phone is mounted on a stand or a wheelchair mount, where the side button is hard to reach.
+
+This application makes use of the Android accessibility service (AccessibilityService) to lock the screen, so it doesn't require root privilege to work.
 
 FEATURES
 

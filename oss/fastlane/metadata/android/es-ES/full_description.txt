@@ -1,6 +1,8 @@
 Pineapple Lock Screen (versión OSS) es una aplicación pequeña, simple, limpia y rápida que te ayuda a apagar la pantalla de tu teléfono (pantalla de bloqueo) sin usar el botón físico de encendido. Esto podría ayudarte a aumentar la vida de tu botón físico de encendido, en caso de que tu botón físico de encendido esté casi roto.
 
-Esta aplicación hace uso de la función de accesibilidad de Android, por lo que no requiere privilegios de root para funcionar. Alternativamente, también hay un modo basado en Shizuku para quienes no puedan usar la función de accesibilidad.
+Esta aplicación también sirve como herramienta de accesibilidad: si te cuesta pulsar el botón físico de encendido por debilidad muscular o enfermedades como la ELA (esclerosis lateral amiotrófica), si pulsarlo te causa dolor por artritis, o si los temblores en las manos te dificultan acertar en el pequeño botón lateral, basta con un toque en la pantalla para bloquear el teléfono. También resulta más cómodo cuando el teléfono está montado en un soporte o en un soporte de silla de ruedas, donde el botón lateral es difícil de alcanzar.
+
+Esta aplicación utiliza el servicio de accesibilidad de Android (AccessibilityService) para bloquear la pantalla, por lo que no requiere privilegios de root para funcionar. Alternativamente, también hay un modo basado en Shizuku para quienes no puedan usar el servicio de accesibilidad.
 
 Pineapple Lock Screen (versión OSS) es la versión de código abierto de la aplicación Pineapple Lock Screen. Tiene la misma funcionalidad que la versión de pago (versión Plus) de la tienda. Si crees que esta aplicación es útil, puedes comprar la versión Plus para apoyar el desarrollo en: https://link.blumia.net/lockscreenplus-playstore
 

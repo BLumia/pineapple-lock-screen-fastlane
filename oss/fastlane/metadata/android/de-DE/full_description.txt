@@ -1,6 +1,8 @@
 Pineapple Lock Screen (OSS-Version) ist eine kleine, schlichte, aufgeräumte und schnelle App, mit der Sie den Bildschirm Ihres Smartphones (Sperrbildschirm) ohne die physische Power-Taste ausschalten können. So verlängern Sie die Lebensdauer Ihrer physischen Power-Taste und beugen einem vorzeitigen Defekt vor.
 
-Diese App nutzt die Bedienungshilfen von Android, daher ist keine Root-Berechtigung erforderlich. Alternativ steht auch ein Shizuku-basierter Modus für alle bereit, die die Bedienungshilfen-Funktion nicht nutzen können.
+Diese App dient auch als Hilfsmittel für die Barrierefreiheit: Wenn Sie die physische Power-Taste aufgrund von Muskelschwäche oder Erkrankungen wie ALS (amyotrophe Lateralsklerose) nur schwer drücken können, wenn das Drücken wegen Arthritis Schmerzen verursacht oder wenn ein Händetremor das genaue Treffen der kleinen Seitentaste erschwert, sperren Sie den Bildschirm einfach mit einem Fingertipp. Auch wenn Ihr Smartphone auf einem Ständer oder einer Rollstuhlhalterung montiert ist und die Seitentaste schwer zu erreichen ist, lässt sich der Bildschirm so leichter sperren.
+
+Diese App nutzt den Bedienungshilfen-Dienst (AccessibilityService) von Android, um den Bildschirm zu sperren, daher ist keine Root-Berechtigung erforderlich. Alternativ steht auch ein Shizuku-basierter Modus für alle bereit, die die Bedienungshilfen-Funktion nicht nutzen können.
 
 Pineapple Lock Screen (OSS-Version) ist die Open-Source-Version der App Pineapple Lock Screen. Sie bietet denselben Funktionsumfang wie die kostenpflichtige Plus-Version im Store. Wenn Ihnen diese App weiterhilft, können Sie die Plus-Version kaufen, um die Entwicklung zu unterstützen: https://link.blumia.net/lockscreenplus-playstore
 
